@@ -1,0 +1,11 @@
+# Python dependencies for the log parser client
+# Python 3.11+ required
+
+# HTTP requests for submitting to service
+requests>=2.28.0
+
+# Code quality
+flake8>=6.0.0
+
+# Testing (unittest is built-in, no external dependencies needed)
+
